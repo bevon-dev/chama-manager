@@ -2,7 +2,7 @@
 
 A web app for managing a chama (merry-go-round savings group), built for Kenyan women's groups and usable by savings groups anywhere.
 
-**Live Demo:** https://github.com/bevon-dev/chama-manager/
+**Live Demo:**  https://bevon-dev.github.io/chama-manager/
 
 ## Features
 - Add and remove members with phone numbers
