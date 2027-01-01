@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chama Manager</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Chama Manager</h1>
+      <p>Track contributions, payouts, fines and loans</p>
+    </header>
+
+    <nav class="tabs">
+      <button class="tab-btn active" data-tab="dashboard">Dashboard</button>
+      <button class="tab-btn" data-tab="members">Members</button>
+      <button class="tab-btn" data-tab="contributions">Contributions</button>
+      <button class="tab-btn" data-tab="payouts">Payouts</button>
+    </nav>
+
+    <section id="dashboard" class="tab-content active">
+      <div class="stats">
+        <div class="stat-card">
+          <h3>Total Members</h3>
+          <p id="stat-members">0</p>
+        </div>
+        <div class="stat-card">
+          <h3>Total Collected</h3>
+          <p id="stat-collected">KSh 0</p>
+        </div>
+        <div class="stat-card">
+          <h3>Next Payout</h3>
+          <p id="stat-next">-</p>
+        </div>
+        <div class="stat-card">
+          <h3>Unpaid This Round</h3>
+          <p id="stat-unpaid">0</p>
+        </div>
+      </div>
+
+      <button id="whatsapp-btn">Copy WhatsApp Summary</button>
+      <p id="copy-msg"></p>
+    </section>
+
+    <section id="members" class="tab-content">
+      <h2>Add Member</h2>
+      <label for="member-name">Full Name</label>
+      <input type="text" id="member-name" placeholder="e.g. Mary Wanjiku">
+
+      <label for="member-phone">Phone Number</label>
+      <input type="text" id="member-phone" placeholder="e.g. 0712345678">
+
+      <button id="add-member-btn">Add Member</button>
+
+      <h2>Members List</h2>
+      <ul id="member-list"></ul>
+    </section>
+
+    <section id="contributions" class="tab-content">
+      <h2>Record Contribution</h2>
+      <label for="contrib-member">Member</label>
+      <select id="contrib-member"></select>
+
+      <label for="contrib-amount">Amount (KSh)</label>
+      <input type="number" id="contrib-amount" placeholder="e.g. 1000">
+
+      <label for="contrib-type">Type</label>
+      <select id="contrib-type">
+        <option value="Contribution">Contribution</option>
+        <option value="Fine">Fine</option>
+        <option value="Loan Repayment">Loan Repayment</option>
+      </select>
+
+      <button id="add-contrib-btn">Record Payment</button>
+
+      <h2>Payment History</h2>
+      <ul id="contrib-list"></ul>
+    </section>
+
+    <section id="payouts" class="tab-content">
+      <h2>Payout Rotation</h2>
+      <p>Members receive payout in the order they were added.</p>
+      <ul id="payout-list"></ul>
+      <button id="complete-payout-btn">Mark Next Payout as Done</button>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
